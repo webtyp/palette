@@ -4,7 +4,7 @@ go 1.26.8
 
 require (
 	webtyp.com/color v0.1.6
-	webtyp.com/crud v0.0.21
+	webtyp.com/crud v0.0.22
 	webtyp.com/ddl v0.0.59
 	webtyp.com/input v0.2.7
 	webtyp.com/lang v0.1.22
