@@ -4,9 +4,9 @@ go 1.27.4
 
 require (
 	webtyp.com/color v0.1.6
-	webtyp.com/crud v0.0.22
+	webtyp.com/crud v0.0.23
 	webtyp.com/ddl v0.0.59
-	webtyp.com/input v0.2.7
+	webtyp.com/input v0.2.9
 	webtyp.com/lang v0.1.24
 	webtyp.com/model v0.2.27
 	webtyp.com/orm v0.12.45
@@ -24,7 +24,8 @@ require (
 	webtyp.com/dom v0.13.35 // indirect
 	webtyp.com/escape v0.1.0 // indirect
 	webtyp.com/events v0.1.15 // indirect
-	webtyp.com/filetype v0.1.1 // indirect
+	webtyp.com/files v0.0.4 // indirect
+	webtyp.com/filetype v0.1.3 // indirect
 	webtyp.com/fmt v1.0.4 // indirect
 	webtyp.com/json v0.5.40 // indirect
 	webtyp.com/msgtype v0.1.2 // indirect
