@@ -13,7 +13,7 @@ require (
 	webtyp.com/router v0.5.17
 	webtyp.com/svg v0.3.46
 	webtyp.com/time v0.6.8
-	webtyp.com/view v0.6.113
+	webtyp.com/view v0.6.115
 )
 
 require (
