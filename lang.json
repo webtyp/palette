@@ -1,25 +1,13 @@
 {
-  "languages": [
-    "es",
-    "zh",
-    "hi",
-    "ar",
-    "pt",
-    "fr",
-    "de",
-    "ru"
-  ],
+  "languages": ["es", "zh", "hi", "ar", "pt", "fr", "de", "ru"],
   "keys": {
-    "Colors": ["Colores", "", "", "", "", "", "", ""],
-    "Color": ["Color", "", "", "", "", "", "", ""],
-    "Name": ["Nombre", "", "", "", "", "", "", ""],
-    "Base hex colour (#RRGGBB). Translucent fill and legible text adapt automatically to light and dark themes.": [
-      "Color base en formato #RRGGBB. El fondo translúcido y el texto legible se adaptan automáticamente al tema claro y oscuro.",
-      "", "", "", "", "", "", ""
-    ],
-    "Manage the colours available for specialties, roles and tags. Changes apply immediately without recompiling.": [
-      "Administra los colores disponibles para especialidades, roles y etiquetas. Los cambios se aplican de inmediato sin recompilar.",
-      "", "", "", "", "", "", ""
-    ]
+    "Base hex colour (#RRGGBB). Translucent fill and legible text adapt automatically to light and dark themes.": ["Color base en formato #RRGGBB. El fondo translúcido y el texto legible se adaptan automáticamente al tema claro y oscuro.", "十六进制基础颜色（#RRGGBB）。半透明填充和易读文字会自动适应浅色和深色主题。", "आधार हेक्स रंग (#RRGGBB)। पारदर्शी भराव और पढ़ने योग्य पाठ हल्की और गहरी थीम के अनुसार अपने आप ढल जाते हैं।", "اللون الأساسي بصيغة سداسية (#RRGGBB). تتكيف التعبئة الشفافة والنص المقروء تلقائيًا مع السمة الفاتحة والداكنة.", "Cor base em hexadecimal (#RRGGBB). O fundo translúcido e o texto legível se adaptam automaticamente aos temas claro e escuro.", "Couleur de base en hexadécimal (#RRGGBB). Le fond translucide et le texte lisible s’adaptent automatiquement aux thèmes clair et sombre.", "Grundfarbe als Hex-Wert (#RRGGBB). Durchscheinende Füllung und lesbarer Text passen sich automatisch an helles und dunkles Design an.", "Базовый цвет в формате HEX (#RRGGBB). Полупрозрачная заливка и читаемый текст сами подстраиваются под светлую и тёмную тему."],
+    "Color": ["Color", "颜色", "रंग", "اللون", "Cor", "Couleur", "Farbe", "Цвет"],
+    "Colors": ["Colores", "颜色列表", "रंग सूची", "الألوان", "Cores", "Couleurs", "Farben", "Цвета"],
+    "Manage the colours available for specialties, roles and tags. Changes apply immediately without recompiling.": ["Administra los colores disponibles para especialidades, roles y etiquetas. Los cambios se aplican de inmediato sin recompilar.", "管理专科、角色和标签可用的颜色。更改立即生效，无需重新编译。", "विशेषज्ञताओं, भूमिकाओं और टैग के लिए उपलब्ध रंग प्रबंधित करें। बदलाव बिना दोबारा कंपाइल किए तुरंत लागू होते हैं।", "أدِر الألوان المتاحة للتخصصات والأدوار والوسوم. تُطبَّق التغييرات فورًا دون إعادة تجميع.", "Gerencie as cores disponíveis para especialidades, papéis e etiquetas. As mudanças valem na hora, sem recompilar.", "Gérez les couleurs disponibles pour les spécialités, rôles et étiquettes. Les changements s’appliquent immédiatement, sans recompiler.", "Verwalte die Farben für Fachbereiche, Rollen und Schlagwörter. Änderungen gelten sofort, ohne neu zu kompilieren.", "Управляйте цветами для специальностей, ролей и меток. Изменения применяются сразу, без перекомпиляции."],
+    "palette: a colour with that name already exists": ["palette: ya existe un color con ese nombre", "palette：已存在同名颜色", "palette: इस नाम का रंग पहले से मौजूद है", "palette: يوجد لون بهذا الاسم بالفعل", "palette: já existe uma cor com esse nome", "palette : une couleur porte déjà ce nom", "palette: eine Farbe mit diesem Namen gibt es schon", "palette: цвет с таким названием уже существует"],
+    "palette: database is required": ["palette: se requiere la base de datos", "palette：需要数据库", "palette: डेटाबेस आवश्यक है", "palette: قاعدة البيانات مطلوبة", "palette: o banco de dados é obrigatório", "palette : la base de données est requise", "palette: die Datenbank fehlt", "palette: нужна база данных"],
+    "palette: id generator is required": ["palette: se requiere el generador de ids", "palette：需要 ID 生成器", "palette: आईडी जनरेटर आवश्यक है", "palette: مولّد المعرّفات مطلوب", "palette: o gerador de ids é obrigatório", "palette : le générateur d’identifiants est requis", "palette: der ID-Generator fehlt", "palette: нужен генератор id"],
+    "palette: tenant is required": ["palette: se requiere el cliente (tenant)", "palette：需要租户", "palette: टेनेंट आवश्यक है", "palette: المستأجر مطلوب", "palette: o tenant é obrigatório", "palette : le locataire est requis", "palette: der Mandant fehlt", "palette: нужен арендатор"]
   }
 }
