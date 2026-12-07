@@ -4,7 +4,7 @@ go 1.27.4
 
 require (
 	webtyp.com/color v0.1.6
-	webtyp.com/crud v0.0.33
+	webtyp.com/crud v0.0.34
 	webtyp.com/ddl v0.0.62
 	webtyp.com/input v0.2.9
 	webtyp.com/lang v0.1.25
