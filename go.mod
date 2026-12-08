@@ -8,7 +8,7 @@ require (
 	webtyp.com/ddl v0.0.62
 	webtyp.com/input v0.2.9
 	webtyp.com/lang v0.1.25
-	webtyp.com/model v0.2.31
+	webtyp.com/model v0.2.32
 	webtyp.com/orm v0.12.45
 	webtyp.com/router v0.5.20
 	webtyp.com/svg v0.3.46
