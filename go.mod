@@ -4,8 +4,8 @@ go 1.27.4
 
 require (
 	webtyp.com/color v0.1.6
-	webtyp.com/crud v0.0.34
-	webtyp.com/ddl v0.0.62
+	webtyp.com/crud v0.0.41
+	webtyp.com/ddl v0.0.64
 	webtyp.com/input v0.2.15
 	webtyp.com/lang v0.1.25
 	webtyp.com/model v0.2.33
@@ -31,4 +31,5 @@ require (
 	webtyp.com/msgtype v0.1.2 // indirect
 	webtyp.com/securityevent v0.0.2 // indirect
 	webtyp.com/storage v0.2.9 // indirect
+	webtyp.com/unixid v0.3.6 // indirect
 )
