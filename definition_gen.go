@@ -4,7 +4,6 @@ package palette
 
 import (
 	"webtyp.com/model"
-	"webtyp.com/orm"
 	"webtyp.com/crud"
 	"webtyp.com/time"
 )
@@ -69,23 +68,6 @@ var PaletteColor_ = struct {
 	Name: "name",
 	Hex: "hex",
 	UpdatedAt: "updated_at",
-}
-
-func ReadOnePaletteColor(qb *orm.QB, model *PaletteColor) (*PaletteColor, error) {
-	err := qb.ReadOne()
-	if err != nil {
-		return nil, err
-	}
-	return model, nil
-}
-
-func ReadAllPaletteColor(qb *orm.QB) (PaletteColorList, error) {
-	var results PaletteColorList
-	err := qb.ReadAll(
-		func() model.Model { return &PaletteColor{} },
-		func(m model.Model) { results = append(results, m.(*PaletteColor)) },
-	)
-	return results, err
 }
 
 // ModelName is the module identity: Definition.Name.
