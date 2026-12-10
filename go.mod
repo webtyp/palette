@@ -9,7 +9,7 @@ require (
 	webtyp.com/input v0.2.15
 	webtyp.com/lang v0.1.25
 	webtyp.com/model v0.2.33
-	webtyp.com/orm v0.12.45
+	webtyp.com/orm v0.12.66
 	webtyp.com/router v0.5.22
 	webtyp.com/svg v0.3.46
 	webtyp.com/time v0.6.8
