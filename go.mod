@@ -6,7 +6,7 @@ require (
 	webtyp.com/color v0.1.6
 	webtyp.com/crud v0.0.42
 	webtyp.com/ddl v0.0.64
-	webtyp.com/input v0.2.15
+	webtyp.com/input v0.2.16
 	webtyp.com/lang v0.1.25
 	webtyp.com/model v0.2.33
 	webtyp.com/orm v0.12.66
