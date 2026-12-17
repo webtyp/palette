@@ -12,7 +12,7 @@ require (
 	webtyp.com/model v0.2.34
 	webtyp.com/orm v0.12.66
 	webtyp.com/router v0.5.23
-	webtyp.com/svg v0.3.46
+	webtyp.com/svg v0.3.56
 	webtyp.com/time v0.6.8
 	webtyp.com/view v0.6.121
 )
