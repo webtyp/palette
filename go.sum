@@ -1,7 +1,7 @@
 webtyp.com/buildassets v0.0.1 h1:p80VNn/Yc6n30DIW/OyN6335NCm/OnWNdyXh6OLXBaA=
 webtyp.com/buildassets v0.0.1/go.mod h1:T3CAVDY7RHuXUA/c42kmEaBgahwlWoQDzzcOutcdpCQ=
-webtyp.com/calendar v0.1.0 h1:lI0i74Ghee+fnYDx2P6XFJQKLyJKTeQbg4eT9IK8980=
-webtyp.com/calendar v0.1.0/go.mod h1:lHsVxVDpLBAGKovlPew9d5c0YiMoNQxfUHG8OfXDhHk=
+webtyp.com/calendar v0.1.1 h1:/omb6BqN2P4eMh2MPPFHUE/28J7TDNi4eug8gm0qLYI=
+webtyp.com/calendar v0.1.1/go.mod h1:vFKIpJSQhMMzXQBXcGsHjnxA8HdLtF/RmNlYFqgQ7Vs=
 webtyp.com/color v0.1.6 h1:501arbD09B3xPCO6wYgG2rJZ48l1EXu3uVxCTGsPUB0=
 webtyp.com/color v0.1.6/go.mod h1:pFWPsiUBZT2mDjvxMpD2d/a9QMHh6RwO7WKMAAVUmSA=
 webtyp.com/country v0.0.2 h1:n7qWj5YvIo8/2YGRwwRumxm+4K04m9pckBzPnp982TE=
@@ -14,8 +14,8 @@ webtyp.com/definitioncheck v0.0.16 h1:sI6HvwEU3K8evFW7B0mdugLstxrL57EtX2Xog/7CsQ
 webtyp.com/definitioncheck v0.0.16/go.mod h1:FBEFJVdv932pYA5OtNaSX1J4Qf6F8w0cXkbgkrpWCpc=
 webtyp.com/document v0.0.3 h1:pt4CyijxyNwMLssILM5eQ/Z4GxRFI/HXkAmMJd0se3E=
 webtyp.com/document v0.0.3/go.mod h1:74ifdxgeIT0SBw8PNIMDV9QXaQis82FBpiWm1Jcr+Jc=
-webtyp.com/dom v0.13.41 h1:ohsqmdJrp2OR9l0Q7/4ckSbX23R07cInUsCzh/7pR78=
-webtyp.com/dom v0.13.41/go.mod h1:nUved2ZQuMHdQxSPeHkHpA1FEU8KDKLxFf0l3GN61Dw=
+webtyp.com/dom v0.13.47 h1:vT1xcNtWma9OlMVBeMEQhYlN6H/7cRiNMXhCBPDK6DA=
+webtyp.com/dom v0.13.47/go.mod h1:Cm4VB6MIaMT6vdDJjwm84buY74kMCoqaR5lg/aq2FcQ=
 webtyp.com/escape v0.1.0 h1:LvAiviOM15TUiJBUK4CO7TLp3oAQ+GoKunaVTVKsklA=
 webtyp.com/escape v0.1.0/go.mod h1:77ZTqob2u8NA2FUu723FzajXwcTk4ddlWWLXtKyOfO4=
 webtyp.com/events v0.1.17 h1:6by8SFqF5HTYyzsVPANNQdvpCUgVeokYeob0EGw1yyU=

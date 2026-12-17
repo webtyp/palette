@@ -6,6 +6,7 @@ require (
 	webtyp.com/color v0.1.6
 	webtyp.com/crud v0.0.42
 	webtyp.com/ddl v0.0.64
+	webtyp.com/dom v0.13.47
 	webtyp.com/input v0.2.16
 	webtyp.com/lang v0.1.25
 	webtyp.com/model v0.2.34
@@ -18,11 +19,10 @@ require (
 
 require (
 	webtyp.com/buildassets v0.0.1 // indirect
-	webtyp.com/calendar v0.1.0 // indirect
+	webtyp.com/calendar v0.1.1 // indirect
 	webtyp.com/country v0.0.2 // indirect
 	webtyp.com/definitioncheck v0.0.16 // indirect
 	webtyp.com/document v0.0.3 // indirect
-	webtyp.com/dom v0.13.41 // indirect
 	webtyp.com/escape v0.1.0 // indirect
 	webtyp.com/events v0.1.17 // indirect
 	webtyp.com/files v0.0.4 // indirect
