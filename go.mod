@@ -3,25 +3,25 @@ module webtyp.com/palette
 go 1.27.4
 
 require (
-	webtyp.com/color v0.1.22
-	webtyp.com/crud v0.0.60
+	webtyp.com/color v0.1.23
+	webtyp.com/crud v0.0.61
 	webtyp.com/ddl v0.0.69
 	webtyp.com/dom v0.13.47
 	webtyp.com/input v0.2.20
-	webtyp.com/lang v0.1.27
+	webtyp.com/lang v0.1.28
 	webtyp.com/model v0.2.38
-	webtyp.com/orm v0.12.83
+	webtyp.com/orm v0.12.84
 	webtyp.com/router v0.5.31
 	webtyp.com/svg v0.3.56
 	webtyp.com/time v0.6.10
-	webtyp.com/view v0.6.140
+	webtyp.com/view v0.6.141
 )
 
 require (
 	webtyp.com/buildassets v0.0.1 // indirect
 	webtyp.com/calendar v0.1.1 // indirect
 	webtyp.com/context v0.0.23 // indirect
-	webtyp.com/country v0.0.7 // indirect
+	webtyp.com/country v0.0.8 // indirect
 	webtyp.com/definitioncheck v0.0.20 // indirect
 	webtyp.com/document v0.0.6 // indirect
 	webtyp.com/escape v0.1.0 // indirect
