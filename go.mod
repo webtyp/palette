@@ -6,15 +6,15 @@ require (
 	webtyp.com/color v0.1.29
 	webtyp.com/crud v0.1.5
 	webtyp.com/ddl v0.0.71
-	webtyp.com/dom v0.13.50
+	webtyp.com/dom v0.13.51
 	webtyp.com/input v0.2.27
 	webtyp.com/lang v0.1.31
 	webtyp.com/model v0.3.0
 	webtyp.com/orm v0.13.3
 	webtyp.com/router v0.5.34
-	webtyp.com/svg v0.3.59
+	webtyp.com/svg v0.3.60
 	webtyp.com/time v0.7.2
-	webtyp.com/view v0.7.7
+	webtyp.com/view v0.7.8
 )
 
 require (
